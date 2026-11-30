@@ -7,7 +7,7 @@
 | Campo        | Valor                          |
 | ------------ | ------------------------------ |
 | Proyecto     | Asistente virtual SIVPRO       |
-| Versión      | 1.1                            |
+| Versión      | 1.2                            |
 | Responsables | Bryan Franco y Andres Mauricio |
 | Fecha        | 25/11/2026                     |
 | Estado       | En revisión                    |
@@ -29,13 +29,13 @@ en el backend y devuelva respuestas claras y verificables.
 
 Este plan debe mantener coherencia con:
 
-- CONSTITUTION.md (versión 1.1).
-- PROJECT_SPEC.md (versión 1.1).
+- CONSTITUTION.md (versión 1.2).
+- PROJECT_SPEC.md (versión 1.2).
 - Decisiones aprobadas durante la clarificación: tabla
   "Decisiones de clarificación (versión 1.1)" de PROJECT_SPEC.md
   (DC-01 a DC-10).
 
-**Versión de la especificación utilizada:** PROJECT_SPEC.md 1.1.
+**Versión de la especificación utilizada:** PROJECT_SPEC.md 1.2.
 
 Las tareas derivadas de este plan están en TASKS.md. La documentación
 se ubicará en `docs/asistente-virtual/`.
@@ -668,7 +668,7 @@ y hora; sin preguntas, respuestas, credenciales ni datos confidenciales).
 ## 15. Criterios para iniciar la implementación
 
 - [ ] La constitución está aprobada.
-- [ ] Los requisitos están claros (PROJECT_SPEC.md 1.1 aprobado).
+- [ ] Los requisitos están claros (PROJECT_SPEC.md 1.2 aprobado).
 - [ ] Se resolvieron las ambigüedades importantes (DC-01 a DC-10).
 - [ ] La arquitectura está definida.
 - [ ] Las tecnologías están seleccionadas y el modelo verificado.
@@ -734,3 +734,4 @@ con evidencias de prueba registradas en TASKS.md.
 | ------- | ---------- | ------------ | ----------- |
 | 1.0     | 25/11/2026 | Elaboración inicial del plan técnico | Bryan Franco y Andres Mauricio |
 | 1.1     | 25/11/2026 | Reorganización según la plantilla PLAN.md: versiones reales, módulos con entradas y salidas, diseño de datos, matriz de pruebas, impacto de riesgos, fechas de decisiones, criterios de inicio y resultado esperado | Bryan Franco y Andres Mauricio |
+| 1.2 | 30/11/2026 | Actualización de referencias a documentos compactados; sin cambio de alcance, tareas ni criterios. Pendiente de aprobación. | Bryan Franco y Andres Mauricio |

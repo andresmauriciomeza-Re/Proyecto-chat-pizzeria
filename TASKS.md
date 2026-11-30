@@ -6,14 +6,14 @@
 | Campo        | Valor                          |
 | ------------ | ------------------------------ |
 | Proyecto     | Asistente virtual SIVPRO       |
-| Versión      | 1.1                            |
+| Versión      | 1.2                            |
 | Responsables | Bryan Franco y Andres Mauricio |
 | Fecha        | 25/11/2026                     |
 | Estado       | En revisión                    |
 
 ## 1. Objetivo
 
-Organizar las tareas necesarias para desarrollar, integrar, verificar y documentar el Asistente virtual SIVPRO, siguiendo PLAN.md 1.1 y los requisitos de PROJECT_SPEC.md 1.1, y respetando CONSTITUTION.md 1.1.
+Organizar las tareas necesarias para desarrollar, integrar, verificar y documentar el Asistente virtual SIVPRO, siguiendo PLAN.md 1.2 y los requisitos de PROJECT_SPEC.md 1.2, y respetando CONSTITUTION.md 1.2.
 
 Cada tarea indica su objetivo, requisitos relacionados, archivos involucrados, dependencias, actividades, resultado esperado, criterio de finalización, evidencia, responsable y estado. Las rutas de archivos se refieren a los repositorios `descarga_zip` (frontend) y `sivpro-backend` (backend).
 
@@ -1798,3 +1798,4 @@ Para las tareas de análisis, la evidencia podrá corresponder a documentos, rev
 | ------- | ---------- | --------------------------------- | ------------------------------ |
 | 1.0     | 25/11/2026 | Elaboración inicial de las tareas | Bryan Franco y Andres Mauricio |
 | 1.1     | 25/11/2026 | Se agregaron archivos, actividades, criterio de finalización, evidencia y responsable a cada tarea; registro de errores, checklist final y resultado final según la plantilla | Bryan Franco y Andres Mauricio |
+| 1.2 | 30/11/2026 | Actualización de referencias a documentos compactados; sin cambio de alcance, tareas ni criterios. Pendiente de aprobación. | Bryan Franco y Andres Mauricio |
